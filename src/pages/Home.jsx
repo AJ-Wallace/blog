@@ -1,4 +1,6 @@
 import working from "../assets/working.jpg";
+import LiveDash from '../components/liveDash';
+import Socials from "../components/socials";
 
 function Home(){
     return(
@@ -6,6 +8,8 @@ function Home(){
             <i><h1>ANDREW WALLACE</h1></i>
             <img src={working} alt="Hang in there cat meme" className="w-[250px]"/>
             <p>Blog site coming soon...</p>
+            <LiveDash />
+            <Socials />
         </div>
     );
 }
